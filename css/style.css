@@ -1,0 +1,196 @@
+@font-face {
+  font-family: "The Seasons";
+  src: url("../fonts/Fontspring-DEMO-theseasons-lt.otf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("../fonts/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  background-color: #ff00ed;
+  padding: 2rem;
+}
+
+header,
+main,
+.works {
+  background-color: #c8b0a4;
+  padding-left: 2rem;
+  padding-top: 2rem;
+  padding-right: 2rem;
+}
+
+.header__container {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.header__nav {
+  display: flex;
+  gap: 2rem;
+}
+
+.main {
+  display: flex;
+}
+
+h1 {
+  color: #fff;
+  font-family: "The Seasons";
+  text-transform: uppercase;
+  /* letter-spacing: 2px; */
+  font-size: 6rem;
+  font-weight: 300;
+  background-color: brown;
+}
+
+p {
+  background-color: rgb(87, 64, 64);
+  font-family: "Montserrat";
+  color: #fff;
+  font-size: 2rem;
+}
+
+.gallery__grid {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 2rem;
+}
+
+.gallery__grid img {
+  width: 150px;
+}
+.main {
+  display: flex;
+  justify-content: space-between;
+}
+
+.main__left {
+  width: 50%;
+  /* background-color: aquamarine; */
+}
+.main__right {
+  display: flex;
+  width: 45%;
+  justify-content: flex-end; /* прижимает содержимое к низу */
+  min-height: 100%; /* чтобы блок занял всю высоту родителя */
+  background-color: blue;
+}
+
+.main__right-container {
+  display: flex;
+  justify-content: flex-end; /* прижимает img к низу контейнера */
+  border-top-left-radius: 100%; /* скругляем верхний левый угол */
+  border-top-right-radius: 100%; /* скругляем верхний правый угол */
+  overflow: hidden; /* чтобы картинка повторяла скругления */
+}
+
+.main__right-container img {
+  width: 100%; /* растягиваем по ширине контейнера */
+  height: auto; /* сохраняем пропорции */
+  display: block; /* убираем лишние пробелы снизу */
+  object-fit: cover; /* картинка заполняет контейнер без деформации */
+}
+
+.works__container {
+  display: flex;
+  align-items: center;
+  gap: 10rem;
+}
+
+.works__container h2 {
+  font-family: "Montserrat";
+  color: #fff;
+  font-size: 4rem;
+  margin-left: 5rem;
+}
+.works-slider__contaier {
+  background-color: #2a060628;
+}
+.slider {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+  height: 400px;
+}
+
+.slider__track {
+  display: flex;
+  gap: 5rem;
+  align-items: center;
+  transition: transform 0.5s ease;
+}
+
+/* базовый вид карточки */
+.slide {
+  flex: 0 0 auto;
+  transition: all 0.4s ease;
+  opacity: 0.5;
+  width: 220px;
+}
+
+.slide img {
+  display: block;
+  width: 200px;
+  height: auto;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+/* центральный слайд (активный) */
+.slide.active {
+  transform: scale(1.4);
+  opacity: 1;
+  z-index: 3;
+  width: 220px;
+  /* margin: 0 1rem; */
+}
+
+/* соседние слева и справа */
+.slide.active + .slide,
+.slide.active ~ .slide:nth-child(n-1) {
+  transform: scale(1.2);
+  opacity: 0.8;
+  z-index: 2;
+}
+
+.slider__btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 2rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #333;
+  z-index: 2;
+}
+
+.slider__btn--prev {
+  left: 10px;
+}
+
+.slider__btn--next {
+  right: 10px;
+}
+
+.slide.left,
+.slide.right {
+  width: 160px;
+  opacity: 0.8;
+}
+
+.slide.small {
+  width: 100px;
+  opacity: 0.5;
+}

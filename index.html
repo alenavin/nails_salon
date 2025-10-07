@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nail Yougo — студия маникюра в Москве</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=The+Seasons&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <div class="header__container">
+        <div class="header__logo">Logo</div>
+        <nav class="header__nav">
+          <a href="#home">Главная</a>
+          <a href="#works">Наши Работы</a>
+          <a href="#price">Прайс</a>
+          <a href="#masters">Мастера</a>
+        </nav>
+        <div class="header__icon">
+          <img src="images/logo.png" alt="Логотип Nail Yougo" />
+        </div>
+      </div>
+    </header>
+
+    <!-- MAIN -->
+    <main id="home" class="main">
+      <section class="main__left">
+        <section class="hero">
+          <div class="hero__content">
+            <h1>Nail Yougo</h1>
+            <p>
+              Студия маникюра, где стиль встречается с заботой.<br />
+              Красота начинается с кончиков пальцев 💅
+            </p>
+
+            <div class="hero__buttons">
+              <a href="#contacts" class="btn btn-primary">Записаться</a>
+              <a href="#works" class="btn btn-secondary">Наши работы</a>
+            </div>
+          </div>
+        </section>
+
+        <section id="works" class="gallery">
+          <div class="container">
+            <h2>Наши работы</h2>
+            <div class="gallery__grid">
+              <img src="images/work1.jpg" alt="Маникюр пример 1" />
+              <img src="images/work2.jpg" alt="Маникюр пример 2" />
+              <img src="images/work3.jpg" alt="Маникюр пример 3" />
+            </div>
+
+            <p class="gallery__tag">#nailyougo</p>
+          </div>
+        </section>
+      </section>
+      <section class="main__right">
+        <div class="main__right-container">
+          <img src="images/main.jpg" alt="Основное фото студии Nail Yougo" />
+        </div>
+      </section>
+    </main>
+
+    <!-- НАШИ РАБОТЫ -->
+    <section class="works">
+      <div class="works__container">
+        <h2>Наши <br />работы</h2>
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sit in
+          molestiae quidem voluptatibus id nisi aperiam.
+        </p>
+      </div>
+      <div class="works-slider__contaier">
+        <section class="slider">
+          <button class="slider__btn slider__btn--prev">‹</button>
+          <div class="slider__track">
+            <div class="slide"><img src="images/work1.jpg" alt="Фото 1" /></div>
+            <div class="slide"><img src="images/work2.jpg" alt="Фото 2" /></div>
+            <div class="slide active">
+              <img src="images/work3.jpg" alt="Фото 3" />
+            </div>
+            <div class="slide"><img src="images/work4.jpg" alt="Фото 4" /></div>
+            <div class="slide"><img src="images/work5.jpg" alt="Фото 5" /></div>
+          </div>
+          <button class="slider__btn slider__btn--next">›</button>
+        </section>
+      </div>
+    </section>
+    <script src="index.js"></script>
+  </body>
+</html>
