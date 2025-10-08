@@ -48,11 +48,11 @@ h1 {
   /* letter-spacing: 2px; */
   font-size: 6rem;
   font-weight: 300;
-  background-color: brown;
+  background-color: rgba(165, 42, 42, 0.608);
 }
 
 p {
-  background-color: rgb(87, 64, 64);
+  /* background-color: rgb(87, 64, 64); */
   font-family: "Montserrat";
   color: #fff;
   font-size: 2rem;
@@ -82,7 +82,7 @@ p {
   width: 45%;
   justify-content: flex-end; /* прижимает содержимое к низу */
   min-height: 100%; /* чтобы блок занял всю высоту родителя */
-  background-color: blue;
+  background-color: rgba(0, 0, 255, 0.431);
 }
 
 .main__right-container {
@@ -121,7 +121,7 @@ p {
   align-items: center;
   overflow: hidden;
   position: relative;
-  height: 400px;
+  height: 25vh;
 }
 
 .slider__track {
@@ -193,4 +193,62 @@ p {
 .slide.small {
   width: 100px;
   opacity: 0.5;
+}
+
+.slider-dots {
+  padding-bottom: 3rem;
+}
+
+.slider-dots__container {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  justify-content: center;
+}
+.slider-dots__container-dot {
+  background-color: #ff00ed;
+  width: 13px;
+  height: 13px;
+  border-radius: 100%;
+}
+
+.dot-medium {
+  width: 16px;
+  height: 16px;
+}
+
+.dot-big {
+  width: 20px;
+  height: 20px;
+}
+
+.main__right-img-cont {
+  width: 45%;
+  background-color: rgba(0, 0, 255, 0.431);
+}
+
+.img-wrap {
+  position: relative;
+  display: flex;
+  /* align-items: center; */
+  /* justify-items: center; */
+  /* align-content: center; */
+}
+
+.img-wrap img {
+  width: 45%;
+  display: block;
+}
+
+.img-pricetag {
+  position: absolute;
+  background-color: #ff00ed;
+  color: #fff;
+  font-size: 1.5rem;
+  height: 8rem;
+  width: 8rem;
+  left: -8%;
+  top: 80%;
+  text-align: center;
+  align-content: center;
 }
